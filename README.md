@@ -188,3 +188,19 @@ journalctl -k --since '15 minutes ago' --no-pager | grep 'UFW BLOCK' | grep 'DPT
 | `429` 或某个模型单独报错 | 看上游限额、重试时间或模型访问权限，再决定是否换模型。 |
 
 最后回到 Mac，重复第 6 步的一条短消息。端口可达、客户端密钥有效和模型实际响应，是三个能分别验证的结果。
+
+---
+
+## 📚 Claude 防封与订阅实战系列指南（全套互链）
+
+如果你在寻找其他固定出口方案（例如直接在 VPS 跑 Claude Code + VS Code Remote-SSH）、自建防封代理或免 KYC 账号获取指南，推荐继续阅读：
+
+| 专题方向 | 开源仓库 / 入口 | 核心亮点 |
+| :--- | :--- | :--- |
+| 🚀 **2026 美国独立 VPS 跑 Claude Code** | [anti-ban-claude-code-vps-guide](https://github.com/sunreview/anti-ban-claude-code-vps-guide) | Mac + 美国独立 VPS 部署 Claude Code（IP 体检 / 按需桌面授权 / VS Code Remote-SSH / 文件同步） |
+| 🛡️ **防封总纲** | [anti-claude](https://github.com/sunreview/anti-claude) | Claude 防封号经验与避坑指南（风控机制 / 养号习惯 / 接码避坑） |
+| 🌐 **自建防封代理全流程** | [claude-anti-ban-reality-hy2-vpn](https://github.com/sunreview/claude-anti-ban-reality-hy2-vpn) | VLESS-Reality + Hysteria2 一键部署 + Clash Verge 配置 + DNS 防泄露（含 Claude Code Skill） |
+| 💳 **免 KYC 成品号购买与使用** | [Claude-Pro-Subscription-Guide](https://github.com/sunreview/Claude-Pro-Subscription-Guide) · [OKSub 官网](https://oksub.net/claude) | 2026 免 KYC Claude Pro / Max 5x 成品号获取与安全登录指南（支持 Claude Code） |
+| 📱 **iPhone 内购订阅方案** | [GetClaudeProByAppleIO](https://github.com/sunreview/GetClaudeProByAppleIO) | 适合 iOS 用户的美区 App Store 礼品卡订阅 ChatGPT / Claude 实战指南 |
+
+👉 **免 KYC Claude Pro / Max 5x 独享成品号直达**：[https://oksub.net/claude](https://oksub.net/claude)
